@@ -1,6 +1,6 @@
 # Data quality report
 
-Built 2026-10-15 · window 2001-01 – 2026-08 (308 months) · all returns monthly, total return, EUR, unhedged · FX: USD: Fed H.10 noon NY (FRED DEXUSEU), month-end; CZK: Czech National Bank fixing, month-end
+Built 2026-11-03 · window 2001-01 – 2026-08 (308 months) · all returns monthly, total return, EUR, unhedged · FX: USD: Fed H.10 noon NY (FRED DEXUSEU), month-end; CZK: Czech National Bank fixing, month-end
 
 | Asset | Months | First | Last | μ (arith.) | σ | CAGR | Max DD | Worst 12m | Default | Source |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Built 2026-10-15 · window 2001-01 – 2026-08 (308 months) · all returns month
 | US Treasury 10Y | 308 | 2001-01 | 2026-08 | 3.0% | 10.1% | 2.5% | -24.1% | -16.3% | on | OECD 10Y govt yield via FRED IRLTLT01USM156N (monthly average); synthetic constant-maturity total return; USD->EUR at month-end FX |
 | German Bund 10Y | 308 | 2001-01 | 2026-08 | 2.8% | 5.0% | 2.7% | -26.7% | -20.4% | on | OECD 10Y govt yield via FRED IRLTLT01DEM156N (monthly average); synthetic constant-maturity total return |
 | Czech govt 10Y | 308 | 2001-01 | 2026-08 | 5.7% | 7.9% | 5.5% | -24.0% | -20.7% | on | OECD 10Y govt yield via FRED IRLTLT01CZM156N (monthly average); synthetic constant-maturity total return; CZK->EUR at month-end FX |
-| EUR cash | 308 | 2001-01 | 2026-08 | 1.4% | 0.5% | 1.4% | -3.0% | -0.6% | on | Euro-area call money rate (OECD via FRED IRSTCI01EZM156N); 2026-02..2026-09 from ESTR (ECB via FRED) |
+| EUR cash | 308 | 2001-01 | 2026-08 | 1.4% | 0.5% | 1.4% | -3.0% | -0.6% | on | Euro-area call money rate (OECD via FRED IRSTCI01EZM156N); 2026-02..2026-10 from ESTR (ECB via FRED) |
 
 ## Correlation matrix
 
@@ -55,20 +55,20 @@ Splice diagnostics (French vs MSCI, EUR, over the main window): EQ_US corr 0.995
 
 ## Checks
 
-- ✅ **FX: Fed EUR/USD vs CNB cross-rate** — max month-end gap 1.67% over 321 months
+- ✅ **FX: Fed EUR/USD vs CNB cross-rate** — max month-end gap 1.67% over 322 months
 - ✅ **EQ_US: index code sanity (2008 USD return)** — MSCI 984000 2008 = -37.6%, expected about -37.6%
-- ✅ **EQ_US: MSCI EUR vs MSCI USD converted at our FX** — mean abs monthly gap 0.17pp over 309 months
+- ✅ **EQ_US: MSCI EUR vs MSCI USD converted at our FX** — mean abs monthly gap 0.17pp over 310 months
 - ✅ **EQ_EU: index code sanity (2008 USD return)** — MSCI 990500 2008 = -46.4%, expected about -46.4%
-- ✅ **EQ_EU: MSCI EUR vs MSCI USD converted at our FX** — mean abs monthly gap 0.17pp over 309 months
+- ✅ **EQ_EU: MSCI EUR vs MSCI USD converted at our FX** — mean abs monthly gap 0.17pp over 310 months
 - ✅ **EQ_EM: index code sanity (2008 USD return)** — MSCI 891800 2008 = -53.3%, expected about -53.3%
-- ✅ **EQ_EM: MSCI EUR vs MSCI USD converted at our FX** — mean abs monthly gap 0.17pp over 309 months
+- ✅ **EQ_EM: MSCI EUR vs MSCI USD converted at our FX** — mean abs monthly gap 0.17pp over 310 months
 - ✅ **EQ_WLD: index code sanity (2008 USD return)** — MSCI 990100 2008 = -40.7%, expected about -40.7%
-- ✅ **EQ_WLD: MSCI EUR vs MSCI USD converted at our FX** — mean abs monthly gap 0.17pp over 309 months
+- ✅ **EQ_WLD: MSCI EUR vs MSCI USD converted at our FX** — mean abs monthly gap 0.17pp over 310 months
 - ✅ **EQ_DE: index code sanity (2008 USD return)** — MSCI 928000 2008 = -45.9%, expected about -45.9%
-- ✅ **EQ_DE: MSCI EUR vs MSCI USD converted at our FX** — mean abs monthly gap 0.17pp over 309 months
+- ✅ **EQ_DE: MSCI EUR vs MSCI USD converted at our FX** — mean abs monthly gap 0.17pp over 310 months
 - ⚠️ **GOLD: month-end price available** — no month-end source reachable - fallback uses monthly averages (vol understated)
-- ✅ **BD_US10: yields in plausible range** — 320 months, out-of-range: []
-- ✅ **BD_DE10: yields in plausible range** — 320 months, out-of-range: []
+- ✅ **BD_US10: yields in plausible range** — 321 months, out-of-range: []
+- ✅ **BD_DE10: yields in plausible range** — 321 months, out-of-range: []
 - ✅ **BD_CZ10: yields in plausible range** — 317 months, out-of-range: []
 - ✅ **CASH: call-money vs ESTR overlap** — mean abs gap 0.012pp over 76 months
 - ✅ **window length** — 2001-01..2026-08 = 308 months (minimum 300)
@@ -92,7 +92,7 @@ Splice diagnostics (French vs MSCI, EUR, over the main window): EQ_US corr 0.995
 - ✅ **BD_CZ10: no implausible monthly moves (>18%)** — flagged []
 - ✅ **CASH_EUR: no gaps in window** — 2001-01..2026-08, missing 0 []
 - ✅ **CASH_EUR: no implausible monthly moves (>1%)** — flagged []
-- ✅ **window is current** — window ends 2026-08, 2 months before today
+- ✅ **window is current** — window ends 2026-08, 3 months before today
 - ✅ **LONG synthetic EUR/USD (CNB D-Mark x 1.95583) vs Fed, overlap** — max gap 1.64% over 24 months
 - ✅ **LONG EQ_US: French vs MSCI overlap** — corr 0.994, tracking error 1.6% p.a., mean gap +0.87pp p.a. over 308 months
 - ✅ **LONG EQ_EU: French vs MSCI overlap** — corr 0.993, tracking error 1.8% p.a., mean gap +0.95pp p.a. over 308 months
