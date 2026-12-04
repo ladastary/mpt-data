@@ -1,5 +1,5 @@
 {
- "run": "2026-11-03T14:09:43Z",
+ "run": "2026-12-04T06:43:17Z",
  "ok": true,
  "published": true,
  "checks": [
@@ -7,7 +7,7 @@
    "check": "FX: Fed EUR/USD vs CNB cross-rate",
    "ok": true,
    "hard": true,
-   "detail": "max month-end gap 1.67% over 322 months"
+   "detail": "max month-end gap 1.67% over 323 months"
   },
   {
    "check": "EQ_US: index code sanity (2008 USD return)",
@@ -19,7 +19,7 @@
    "check": "EQ_US: MSCI EUR vs MSCI USD converted at our FX",
    "ok": true,
    "hard": true,
-   "detail": "mean abs monthly gap 0.17pp over 310 months"
+   "detail": "mean abs monthly gap 0.17pp over 311 months"
   },
   {
    "check": "EQ_EU: index code sanity (2008 USD return)",
@@ -31,7 +31,7 @@
    "check": "EQ_EU: MSCI EUR vs MSCI USD converted at our FX",
    "ok": true,
    "hard": true,
-   "detail": "mean abs monthly gap 0.17pp over 310 months"
+   "detail": "mean abs monthly gap 0.17pp over 311 months"
   },
   {
    "check": "EQ_EM: index code sanity (2008 USD return)",
@@ -43,7 +43,7 @@
    "check": "EQ_EM: MSCI EUR vs MSCI USD converted at our FX",
    "ok": true,
    "hard": true,
-   "detail": "mean abs monthly gap 0.17pp over 310 months"
+   "detail": "mean abs monthly gap 0.17pp over 311 months"
   },
   {
    "check": "EQ_WLD: index code sanity (2008 USD return)",
@@ -55,7 +55,7 @@
    "check": "EQ_WLD: MSCI EUR vs MSCI USD converted at our FX",
    "ok": true,
    "hard": true,
-   "detail": "mean abs monthly gap 0.17pp over 310 months"
+   "detail": "mean abs monthly gap 0.17pp over 311 months"
   },
   {
    "check": "EQ_DE: index code sanity (2008 USD return)",
@@ -67,7 +67,7 @@
    "check": "EQ_DE: MSCI EUR vs MSCI USD converted at our FX",
    "ok": true,
    "hard": true,
-   "detail": "mean abs monthly gap 0.17pp over 310 months"
+   "detail": "mean abs monthly gap 0.17pp over 311 months"
   },
   {
    "check": "GOLD: month-end price available",
@@ -79,19 +79,19 @@
    "check": "BD_US10: yields in plausible range",
    "ok": true,
    "hard": true,
-   "detail": "321 months, out-of-range: []"
+   "detail": "322 months, out-of-range: []"
   },
   {
    "check": "BD_DE10: yields in plausible range",
    "ok": true,
    "hard": true,
-   "detail": "321 months, out-of-range: []"
+   "detail": "322 months, out-of-range: []"
   },
   {
    "check": "BD_CZ10: yields in plausible range",
    "ok": true,
    "hard": true,
-   "detail": "317 months, out-of-range: []"
+   "detail": "319 months, out-of-range: []"
   },
   {
    "check": "CASH: call-money vs ESTR overlap",
@@ -103,13 +103,13 @@
    "check": "window length",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08 = 308 months (minimum 300)"
+   "detail": "2001-01..2026-10 = 310 months (minimum 300)"
   },
   {
    "check": "EQ_US: no gaps in window",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08, missing 0 []"
+   "detail": "2001-01..2026-10, missing 0 []"
   },
   {
    "check": "EQ_US: no implausible monthly moves (>35%)",
@@ -121,7 +121,7 @@
    "check": "EQ_EU: no gaps in window",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08, missing 0 []"
+   "detail": "2001-01..2026-10, missing 0 []"
   },
   {
    "check": "EQ_EU: no implausible monthly moves (>35%)",
@@ -133,7 +133,7 @@
    "check": "EQ_EM: no gaps in window",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08, missing 0 []"
+   "detail": "2001-01..2026-10, missing 0 []"
   },
   {
    "check": "EQ_EM: no implausible monthly moves (>35%)",
@@ -145,7 +145,7 @@
    "check": "EQ_WLD: no gaps in window",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08, missing 0 []"
+   "detail": "2001-01..2026-10, missing 0 []"
   },
   {
    "check": "EQ_WLD: no implausible monthly moves (>35%)",
@@ -157,7 +157,7 @@
    "check": "EQ_DE: no gaps in window",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08, missing 0 []"
+   "detail": "2001-01..2026-10, missing 0 []"
   },
   {
    "check": "EQ_DE: no implausible monthly moves (>35%)",
@@ -169,7 +169,7 @@
    "check": "GOLD: no gaps in window",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08, missing 0 []"
+   "detail": "2001-01..2026-10, missing 0 []"
   },
   {
    "check": "GOLD: no implausible monthly moves (>25%)",
@@ -181,7 +181,7 @@
    "check": "BD_US10: no gaps in window",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08, missing 0 []"
+   "detail": "2001-01..2026-10, missing 0 []"
   },
   {
    "check": "BD_US10: no implausible monthly moves (>18%)",
@@ -193,7 +193,7 @@
    "check": "BD_DE10: no gaps in window",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08, missing 0 []"
+   "detail": "2001-01..2026-10, missing 0 []"
   },
   {
    "check": "BD_DE10: no implausible monthly moves (>18%)",
@@ -205,7 +205,7 @@
    "check": "BD_CZ10: no gaps in window",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08, missing 0 []"
+   "detail": "2001-01..2026-10, missing 0 []"
   },
   {
    "check": "BD_CZ10: no implausible monthly moves (>18%)",
@@ -217,7 +217,7 @@
    "check": "CASH_EUR: no gaps in window",
    "ok": true,
    "hard": true,
-   "detail": "2001-01..2026-08, missing 0 []"
+   "detail": "2001-01..2026-10, missing 0 []"
   },
   {
    "check": "CASH_EUR: no implausible monthly moves (>1%)",
@@ -229,7 +229,7 @@
    "check": "window is current",
    "ok": true,
    "hard": false,
-   "detail": "window ends 2026-08, 3 months before today"
+   "detail": "window ends 2026-10, 2 months before today"
   },
   {
    "check": "LONG synthetic EUR/USD (CNB D-Mark x 1.95583) vs Fed, overlap",
@@ -241,122 +241,122 @@
    "check": "LONG EQ_US: French vs MSCI overlap",
    "ok": true,
    "hard": false,
-   "detail": "corr 0.994, tracking error 1.6% p.a., mean gap +0.87pp p.a. over 308 months"
+   "detail": "corr 0.994, tracking error 1.6% p.a., mean gap +0.86pp p.a. over 309 months"
   },
   {
    "check": "LONG EQ_EU: French vs MSCI overlap",
    "ok": true,
    "hard": false,
-   "detail": "corr 0.993, tracking error 1.8% p.a., mean gap +0.95pp p.a. over 308 months"
+   "detail": "corr 0.993, tracking error 1.8% p.a., mean gap +0.93pp p.a. over 310 months"
   },
   {
    "check": "LONG EQ_EM: French vs MSCI overlap",
    "ok": true,
    "hard": false,
-   "detail": "corr 0.992, tracking error 2.3% p.a., mean gap +0.72pp p.a. over 308 months"
+   "detail": "corr 0.992, tracking error 2.3% p.a., mean gap +0.70pp p.a. over 310 months"
   },
   {
    "check": "LONG EQ_US: no gaps or implausible moves",
    "ok": true,
    "hard": false,
-   "detail": "1991-02..2026-08, missing [], flagged []"
+   "detail": "1991-02..2026-10, missing [], flagged []"
   },
   {
    "check": "LONG EQ_EU: no gaps or implausible moves",
    "ok": true,
    "hard": false,
-   "detail": "1991-02..2026-08, missing [], flagged []"
+   "detail": "1991-02..2026-10, missing [], flagged []"
   },
   {
    "check": "LONG EQ_EM: no gaps or implausible moves",
    "ok": true,
    "hard": false,
-   "detail": "1991-02..2026-08, missing [], flagged []"
+   "detail": "1991-02..2026-10, missing [], flagged []"
   },
   {
    "check": "LONG GOLD: no gaps or implausible moves",
    "ok": true,
    "hard": false,
-   "detail": "1991-02..2026-08, missing [], flagged []"
+   "detail": "1991-02..2026-10, missing [], flagged []"
   },
   {
    "check": "LONG BD_US10: no gaps or implausible moves",
    "ok": true,
    "hard": false,
-   "detail": "1991-02..2026-08, missing [], flagged []"
+   "detail": "1991-02..2026-10, missing [], flagged []"
   },
   {
    "check": "LONG BD_DE10: no gaps or implausible moves",
    "ok": true,
    "hard": false,
-   "detail": "1991-02..2026-08, missing [], flagged []"
+   "detail": "1991-02..2026-10, missing [], flagged []"
   },
   {
    "check": "LONG CASH_EUR: no gaps or implausible moves",
    "ok": true,
    "hard": false,
-   "detail": "1991-02..2026-08, missing [], flagged []"
+   "detail": "1991-02..2026-10, missing [], flagged []"
   },
   {
    "check": "LONG long window start",
    "ok": true,
    "hard": false,
-   "detail": "starts 1991-02 (must start by 1992-01), 427 months"
+   "detail": "starts 1991-02 (must start by 1992-01), 429 months"
   }
  ],
  "log": [
-  "[PASS] FX: Fed EUR/USD vs CNB cross-rate: max month-end gap 1.67% over 322 months",
+  "[PASS] FX: Fed EUR/USD vs CNB cross-rate: max month-end gap 1.67% over 323 months",
   "[PASS] EQ_US: index code sanity (2008 USD return): MSCI 984000 2008 = -37.6%, expected about -37.6%",
-  "[PASS] EQ_US: MSCI EUR vs MSCI USD converted at our FX: mean abs monthly gap 0.17pp over 310 months",
+  "[PASS] EQ_US: MSCI EUR vs MSCI USD converted at our FX: mean abs monthly gap 0.17pp over 311 months",
   "[PASS] EQ_EU: index code sanity (2008 USD return): MSCI 990500 2008 = -46.4%, expected about -46.4%",
-  "[PASS] EQ_EU: MSCI EUR vs MSCI USD converted at our FX: mean abs monthly gap 0.17pp over 310 months",
+  "[PASS] EQ_EU: MSCI EUR vs MSCI USD converted at our FX: mean abs monthly gap 0.17pp over 311 months",
   "[PASS] EQ_EM: index code sanity (2008 USD return): MSCI 891800 2008 = -53.3%, expected about -53.3%",
-  "[PASS] EQ_EM: MSCI EUR vs MSCI USD converted at our FX: mean abs monthly gap 0.17pp over 310 months",
+  "[PASS] EQ_EM: MSCI EUR vs MSCI USD converted at our FX: mean abs monthly gap 0.17pp over 311 months",
   "[PASS] EQ_WLD: index code sanity (2008 USD return): MSCI 990100 2008 = -40.7%, expected about -40.7%",
-  "[PASS] EQ_WLD: MSCI EUR vs MSCI USD converted at our FX: mean abs monthly gap 0.17pp over 310 months",
+  "[PASS] EQ_WLD: MSCI EUR vs MSCI USD converted at our FX: mean abs monthly gap 0.17pp over 311 months",
   "[PASS] EQ_DE: index code sanity (2008 USD return): MSCI 928000 2008 = -45.9%, expected about -45.9%",
-  "[PASS] EQ_DE: MSCI EUR vs MSCI USD converted at our FX: mean abs monthly gap 0.17pp over 310 months",
+  "[PASS] EQ_DE: MSCI EUR vs MSCI USD converted at our FX: mean abs monthly gap 0.17pp over 311 months",
   "LBMA gold unavailable: download failed: https://prices.lbma.org.uk/json/gold_pm.json (HTTP Error 403: Forbidden)",
   "Bundesbank gold unavailable: Bundesbank: no matching series; D.XAU.USD.EA.AC.C05: download failed: https://api.statistiken.bundesbank.de/rest/data/BBEX3/D.XAU.USD.EA.AC.C05?format=sdmx_csv&startPeriod=2000-01-01 (HTTP Error 404: Not Found) | D.XAU.USD.EA.AC.: download failed: https://api.statistiken.bundesbank.de/rest/data/BBEX3/D.XAU.USD.EA.AC.?format=sdmx_csv&startPeriod=2000-01-01 (HTTP Error 404: Not Found) | D.XAU.....: download failed: https://api.statistiken.bundesbank.de/rest/data/BBEX3/D.XAU.....?format=sdmx_csv&startPeriod=2000-01-01 (HTTP Error 404: Not Found) | D..XAU....: download failed: https://api.statistiken.bundesbank.de/rest/data/BBEX3/D..XAU....?format=sdmx_csv&startPeriod=2000-01-01 (HTTP Error 404: Not Found)",
   "[WARN] GOLD: month-end price available: no month-end source reachable - fallback uses monthly averages (vol understated)",
-  "[PASS] BD_US10: yields in plausible range: 321 months, out-of-range: []",
-  "[PASS] BD_DE10: yields in plausible range: 321 months, out-of-range: []",
-  "[PASS] BD_CZ10: yields in plausible range: 317 months, out-of-range: []",
+  "[PASS] BD_US10: yields in plausible range: 322 months, out-of-range: []",
+  "[PASS] BD_DE10: yields in plausible range: 322 months, out-of-range: []",
+  "[PASS] BD_CZ10: yields in plausible range: 319 months, out-of-range: []",
   "[PASS] CASH: call-money vs ESTR overlap: mean abs gap 0.012pp over 76 months",
   "First available month per asset: {'EQ_US': '2001-01', 'EQ_EU': '2001-01', 'EQ_EM': '2001-01', 'EQ_WLD': '2001-01', 'EQ_DE': '2001-01', 'GOLD': '2000-02', 'BD_US10': '2000-02', 'BD_DE10': '2000-02', 'BD_CZ10': '2000-05', 'CASH_EUR': '2000-01'}",
-  "[PASS] window length: 2001-01..2026-08 = 308 months (minimum 300)",
-  "[PASS] EQ_US: no gaps in window: 2001-01..2026-08, missing 0 []",
+  "[PASS] window length: 2001-01..2026-10 = 310 months (minimum 300)",
+  "[PASS] EQ_US: no gaps in window: 2001-01..2026-10, missing 0 []",
   "[PASS] EQ_US: no implausible monthly moves (>35%): flagged []",
-  "[PASS] EQ_EU: no gaps in window: 2001-01..2026-08, missing 0 []",
+  "[PASS] EQ_EU: no gaps in window: 2001-01..2026-10, missing 0 []",
   "[PASS] EQ_EU: no implausible monthly moves (>35%): flagged []",
-  "[PASS] EQ_EM: no gaps in window: 2001-01..2026-08, missing 0 []",
+  "[PASS] EQ_EM: no gaps in window: 2001-01..2026-10, missing 0 []",
   "[PASS] EQ_EM: no implausible monthly moves (>35%): flagged []",
-  "[PASS] EQ_WLD: no gaps in window: 2001-01..2026-08, missing 0 []",
+  "[PASS] EQ_WLD: no gaps in window: 2001-01..2026-10, missing 0 []",
   "[PASS] EQ_WLD: no implausible monthly moves (>35%): flagged []",
-  "[PASS] EQ_DE: no gaps in window: 2001-01..2026-08, missing 0 []",
+  "[PASS] EQ_DE: no gaps in window: 2001-01..2026-10, missing 0 []",
   "[PASS] EQ_DE: no implausible monthly moves (>35%): flagged []",
-  "[PASS] GOLD: no gaps in window: 2001-01..2026-08, missing 0 []",
+  "[PASS] GOLD: no gaps in window: 2001-01..2026-10, missing 0 []",
   "[PASS] GOLD: no implausible monthly moves (>25%): flagged []",
-  "[PASS] BD_US10: no gaps in window: 2001-01..2026-08, missing 0 []",
+  "[PASS] BD_US10: no gaps in window: 2001-01..2026-10, missing 0 []",
   "[PASS] BD_US10: no implausible monthly moves (>18%): flagged []",
-  "[PASS] BD_DE10: no gaps in window: 2001-01..2026-08, missing 0 []",
+  "[PASS] BD_DE10: no gaps in window: 2001-01..2026-10, missing 0 []",
   "[PASS] BD_DE10: no implausible monthly moves (>18%): flagged []",
-  "[PASS] BD_CZ10: no gaps in window: 2001-01..2026-08, missing 0 []",
+  "[PASS] BD_CZ10: no gaps in window: 2001-01..2026-10, missing 0 []",
   "[PASS] BD_CZ10: no implausible monthly moves (>18%): flagged []",
-  "[PASS] CASH_EUR: no gaps in window: 2001-01..2026-08, missing 0 []",
+  "[PASS] CASH_EUR: no gaps in window: 2001-01..2026-10, missing 0 []",
   "[PASS] CASH_EUR: no implausible monthly moves (>1%): flagged []",
-  "[PASS] window is current: window ends 2026-08, 3 months before today",
+  "[PASS] window is current: window ends 2026-10, 2 months before today",
   "[PASS] LONG synthetic EUR/USD (CNB D-Mark x 1.95583) vs Fed, overlap: max gap 1.64% over 24 months",
-  "[PASS] LONG EQ_US: French vs MSCI overlap: corr 0.994, tracking error 1.6% p.a., mean gap +0.87pp p.a. over 308 months",
-  "[PASS] LONG EQ_EU: French vs MSCI overlap: corr 0.993, tracking error 1.8% p.a., mean gap +0.95pp p.a. over 308 months",
-  "[PASS] LONG EQ_EM: French vs MSCI overlap: corr 0.992, tracking error 2.3% p.a., mean gap +0.72pp p.a. over 308 months",
-  "[PASS] LONG EQ_US: no gaps or implausible moves: 1991-02..2026-08, missing [], flagged []",
-  "[PASS] LONG EQ_EU: no gaps or implausible moves: 1991-02..2026-08, missing [], flagged []",
-  "[PASS] LONG EQ_EM: no gaps or implausible moves: 1991-02..2026-08, missing [], flagged []",
-  "[PASS] LONG GOLD: no gaps or implausible moves: 1991-02..2026-08, missing [], flagged []",
-  "[PASS] LONG BD_US10: no gaps or implausible moves: 1991-02..2026-08, missing [], flagged []",
-  "[PASS] LONG BD_DE10: no gaps or implausible moves: 1991-02..2026-08, missing [], flagged []",
-  "[PASS] LONG CASH_EUR: no gaps or implausible moves: 1991-02..2026-08, missing [], flagged []",
-  "[PASS] LONG long window start: starts 1991-02 (must start by 1992-01), 427 months"
+  "[PASS] LONG EQ_US: French vs MSCI overlap: corr 0.994, tracking error 1.6% p.a., mean gap +0.86pp p.a. over 309 months",
+  "[PASS] LONG EQ_EU: French vs MSCI overlap: corr 0.993, tracking error 1.8% p.a., mean gap +0.93pp p.a. over 310 months",
+  "[PASS] LONG EQ_EM: French vs MSCI overlap: corr 0.992, tracking error 2.3% p.a., mean gap +0.70pp p.a. over 310 months",
+  "[PASS] LONG EQ_US: no gaps or implausible moves: 1991-02..2026-10, missing [], flagged []",
+  "[PASS] LONG EQ_EU: no gaps or implausible moves: 1991-02..2026-10, missing [], flagged []",
+  "[PASS] LONG EQ_EM: no gaps or implausible moves: 1991-02..2026-10, missing [], flagged []",
+  "[PASS] LONG GOLD: no gaps or implausible moves: 1991-02..2026-10, missing [], flagged []",
+  "[PASS] LONG BD_US10: no gaps or implausible moves: 1991-02..2026-10, missing [], flagged []",
+  "[PASS] LONG BD_DE10: no gaps or implausible moves: 1991-02..2026-10, missing [], flagged []",
+  "[PASS] LONG CASH_EUR: no gaps or implausible moves: 1991-02..2026-10, missing [], flagged []",
+  "[PASS] LONG long window start: starts 1991-02 (must start by 1992-01), 429 months"
  ]
 }
